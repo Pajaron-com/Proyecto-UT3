@@ -15,13 +15,13 @@ jobs:
     steps:
       # Paso 1: Descargar el código fuente del repositorio
       - name: Descargar código fuente (Checkout)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # Paso 2: Configurar el entorno de Node.js
-      - name: Configurar Node.js (v20)
-        uses: actions/setup-node@v4
+      - name: Configurar Node.js (v24)
+        uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       # Paso 3: Instalar las dependencias del proyecto
